@@ -4,8 +4,9 @@
 -- El usuario DUEÑO se crea automáticamente al iniciar el
 -- backend (ver .env: DUENO_EMAIL y DUENO_PASSWORD).
 -- =====================================================
-DROP DATABASE IF EXISTS farmacia;
-CREATE DATABASE farmacia CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
+CREATE DATABASE IF NOT EXISTS farmacia
+CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
+
 USE farmacia;
 
 -- ---------- Usuarios y seguridad ----------
